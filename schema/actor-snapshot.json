@@ -1,0 +1,60 @@
+{
+  "actor": {
+    "id": "97JSs7OuFX55yGZ2U",
+    "fullName": "benthepythondev/dailymed-drug-labels-scraper",
+    "title": "DailyMed Drug Labels Scraper - SPL Metadata",
+    "url": "https://apify.com/benthepythondev/dailymed-drug-labels-scraper"
+  },
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 5e-05,
+      "BRONZE": 4.5e-05,
+      "SILVER": 4.25e-05,
+      "GOLD": 4e-05,
+      "PLATINUM": 3.75e-05,
+      "DIAMOND": 3.5e-05
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.002,
+      "BRONZE": 0.0018,
+      "SILVER": 0.0017,
+      "GOLD": 0.0016,
+      "PLATINUM": 0.0015,
+      "DIAMOND": 0.0014
+    }
+  },
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 300,
+    "memoryMbytes": 512
+  },
+  "sampleRun": {
+    "runId": "LecmJhqkZh40FdawK",
+    "datasetId": "dLMV1Ag0Xcnn0ceTe",
+    "input": {
+      "drugName": "aspirin",
+      "maxResults": 3
+    },
+    "startedAt": "2026-12-17T01:40:50.777Z",
+    "finishedAt": "2026-12-17T01:40:53.813Z",
+    "status": "SUCCEEDED",
+    "buildId": "j6ucfPgku6moFp2kw",
+    "buildNumber": "1.0.1",
+    "rows": 3
+  },
+  "noMatchRun": {
+    "runId": "aXFgP4ynIouB3wfOA",
+    "datasetId": "K2AYKWCkLhlcHBsjS",
+    "input": {
+      "drugName": "zzzznosuchdrugxyzq",
+      "maxResults": 3
+    },
+    "startedAt": "2026-12-17T01:41:13.667Z",
+    "finishedAt": "2026-12-17T01:41:16.620Z",
+    "status": "FAILED",
+    "buildId": "j6ucfPgku6moFp2kw",
+    "buildNumber": "1.0.1",
+    "rows": 0
+  },
+  "verifiedAt": "2026-12-17"
+}
